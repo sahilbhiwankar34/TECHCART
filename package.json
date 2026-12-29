@@ -1,0 +1,35 @@
+{
+  "name": "techcart",
+  "version": "1.0.0",
+  "description": "TechCart — Responsive, SEO-ready electronics e-commerce website powered by Node.js, Express.js, and MySQL.",
+  "main": "BACKEND/server.js",
+  "scripts": {
+    "start": "node BACKEND/server.js",
+    "dev": "nodemon BACKEND/server.js",
+    "test": "echo \"No automated test suite configured yet\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "techcart",
+    "ecommerce",
+    "electronics",
+    "express",
+    "mysql"
+  ],
+  "author": "TechCart",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

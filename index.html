@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Shop smartphones, laptops, headphones, smart watches and electronic accessories at TechCart. Technology Made Easy. Shopping Made Smarter.">
+  <meta name="keywords" content="TechCart, electronics store, buy smartphones online, laptops for students, wireless headphones, smart watches, electronic accessories">
+  <meta name="author" content="TechCart">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2554e8">
+
+  <meta property="og:title" content="TechCart | Technology Made Easy. Shopping Made Smarter.">
+  <meta property="og:description" content="Discover smartphones, laptops, headphones, smart watches and accessories selected for students, professionals and tech enthusiasts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:site_name" content="TechCart">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TechCart | Technology Made Easy. Shopping Made Smarter.">
+  <meta name="twitter:description" content="Shop smartphones, laptops, headphones, smart watches and electronic accessories at TechCart.">
+
+  <title>TechCart | Technology Made Easy. Shopping Made Smarter.</title>
+
+  <link rel="canonical" href="https://example.com/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232554e8'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='white'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "OnlineStore",
+        "name": "TechCart",
+        "url": "https://example.com/",
+        "slogan": "Technology Made Easy. Shopping Made Smarter.",
+        "description": "Online electronics store offering smartphones, laptops, headphones, smart watches and electronic accessories."
+      },
+      {
+        "@type": "WebSite",
+        "name": "TechCart",
+        "url": "https://example.com/"
+      }
+    ]
+  }
+  </script>
+
+  <script src="script.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <a class="brand" href="#home" aria-label="TechCart home">
+        <span class="brand-mark" aria-hidden="true">T</span>Tech<span>Cart</span>
+      </a>
+
+      <div class="nav-panel" id="navPanel">
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-auth">
+          <span id="userGreeting" class="nav-greeting" style="display: none;"></span>
+          <a href="profile.html" id="profileLink" class="nav-btn" style="display: none;">My Profile</a>
+          <a href="login.html" id="authLink" class="nav-btn nav-btn-primary">Login / Register</a>
+          <button type="button" id="logoutNavBtn" class="nav-btn nav-btn-danger" style="display: none;">Logout</button>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a class="cart-link" href="cart.html" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navPanel"
+        >
+          <svg id="menuIconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg id="menuIconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display: none;" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="pulse" aria-hidden="true"></span>
+            Your trusted electronics destination
+          </div>
+
+          <h1>
+            Technology Made Easy.<br>
+            <span>Shopping Made Smarter.</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Smartphones, laptops, headphones, smart watches &amp; accessories.
+          </p>
+
+          <p class="hero-text">
+            Curated electronics built for college students, working professionals,
+            and tech enthusiasts—combining dependable performance with transparent pricing.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">
+              Shop Electronics <span aria-hidden="true">→</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#categories">
+              Browse Categories
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Live Product Catalog
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Secure JWT Accounts
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Free Demo Delivery
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Illustration of a laptop, smartphone, and wireless headphones">
+          <div class="orb orb-one" aria-hidden="true"></div>
+          <div class="orb orb-two" aria-hidden="true"></div>
+
+          <div class="device laptop" aria-hidden="true">
+            <div class="laptop-screen">
+              <div class="screen-glow">
+                TECH<br><b>CART</b>
+              </div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+
+          <div class="device phone" aria-hidden="true">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <span>✦</span>
+              <small>SHOP<br>SMARTER</small>
+            </div>
+          </div>
+
+          <div class="device headphones" aria-hidden="true">
+            <div class="headband"></div>
+            <div class="ear ear-left"></div>
+            <div class="ear ear-right"></div>
+          </div>
+
+          <div class="float-tag" aria-hidden="true">
+            <strong>4.8 ★</strong> Top student-picked tech
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip" aria-label="Why shop with TechCart">
+      <div class="container trust-grid">
+
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div>
+            <strong>Secure Accounts</strong>
+            <span>Hashed passwords &amp; JWT</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <div>
+            <strong>Free Delivery</strong>
+            <span>On all cart orders</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div>
+            <strong>Fast Discovery</strong>
+            <span>Search &amp; filter instantly</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <div>
+            <strong>Customer First</strong>
+            <span>Here to help you choose</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CATEGORIES SECTION -->
+    <section class="section container" id="categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Browse by Category</p>
+          <h2>Shop your favourite tech</h2>
+        </div>
+        <p>
+          Pick a category to jump straight to matching products for study, work, and entertainment.
+        </p>
+      </div>
+
+      <div class="category-grid">
+
+        <button type="button" class="category-card cat-blue" data-category="smartphones">
+          <span class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          </span>
+          <strong>Smartphones</strong>
+          <small>Stay connected everywhere</small>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+
+        <button type="button" class="category-card cat-purple" data-category="laptops">
+          <span class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg>
+          </span>
+          <strong>Laptops</strong>
+          <small>Study &amp; work without limits</small>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+
+        <button type="button" class="category-card cat-orange" data-category="audio">
+          <span class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+          </span>
+          <strong>Headphones &amp; Audio</strong>
+          <small>Hear every crisp detail</small>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+
+        <button type="button" class="category-card cat-green" data-category="watches">
+          <span class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg>
+          </span>
+          <strong>Smart Watches</strong>
+          <small>Track fitness &amp; goals</small>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- FEATURED PRODUCTS SECTION -->
+    <section class="section products-section" id="products">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Handpicked For You</p>
+            <h2>Featured electronics</h2>
+          </div>
+          <p>
+            Loaded live from the TechCart MySQL database. Search, filter by category, or add items to your cart.
+          </p>
+        </div>
+
+        <!-- SEARCH, FILTER & SORT TOOLBAR -->
+        <div class="products-toolbar">
+          <div class="toolbar-top">
+            <div class="search-box">
+              <label for="productSearch" class="sr-only">Search products</label>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="productSearch"
+                placeholder="Search smartphones, laptops, headphones..."
+                autocomplete="off"
+              >
+              <button type="button" id="clearSearch" class="search-clear" aria-label="Clear search">×</button>
+            </div>
+
+            <label for="productSort" class="sr-only">Sort products</label>
+            <select id="productSort" class="sort-select" aria-label="Sort products">
+              <option value="default">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+
+          <div class="toolbar-bottom">
+            <div class="filter-pills" id="categoryFilters" role="group" aria-label="Filter products by category">
+              <button type="button" class="filter-pill active" data-filter="all">All</button>
+            </div>
+
+            <p class="results-count" id="productCount" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <!-- PRODUCTS LOAD FROM MYSQL -->
+        <div class="product-grid" id="productGrid">
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-box skeleton-img"></div>
+            <div class="skeleton-box skeleton-line short"></div>
+            <div class="skeleton-box skeleton-line title"></div>
+            <div class="skeleton-box skeleton-line full"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-box skeleton-img"></div>
+            <div class="skeleton-box skeleton-line short"></div>
+            <div class="skeleton-box skeleton-line title"></div>
+            <div class="skeleton-box skeleton-line full"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-box skeleton-img"></div>
+            <div class="skeleton-box skeleton-line short"></div>
+            <div class="skeleton-box skeleton-line title"></div>
+            <div class="skeleton-box skeleton-line full"></div>
+          </div>
+        </div>
+
+        <p class="demo-note" id="productMessage" role="status" aria-live="polite">
+          Loading products from TechCart database...
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section container about-section" id="about">
+
+      <div class="about-art" aria-hidden="true">
+        <div class="about-symbol">
+          TC<span>✦</span>
+        </div>
+        <p>
+          Technology Made Easy.<br>
+          Shopping Made Smarter.
+        </p>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow">About TechCart</p>
+
+        <h2>Built for modern everyday shoppers.</h2>
+
+        <p>
+          TechCart is an electronics e-commerce brand created to make discovering
+          reliable gadgets simple, transparent, and enjoyable. From smartphones
+          and study laptops to noise-cancelling headphones and smart watches,
+          we focus on practical value.
+        </p>
+
+        <p>
+          Developed as a full-stack web project powered by Node.js, Express.js,
+          and MySQL, TechCart showcases secure user authentication, dynamic
+          database-driven product listings, responsive design, and search-engine-friendly
+          architecture.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <strong>Students</strong>
+            <span>Study-ready laptops &amp; audio</span>
+          </div>
+          <div class="stat-card">
+            <strong>Professionals</strong>
+            <span>Dependable daily gear</span>
+          </div>
+          <div class="stat-card">
+            <strong>Enthusiasts</strong>
+            <span>Smart wearable tech</span>
+          </div>
+        </div>
+
+        <a class="text-link" href="#contact">
+          Get in touch with our team <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <p class="eyebrow">Contact Us</p>
+
+          <h2>
+            Have a question?<br>
+            We're happy to help.
+          </h2>
+
+          <p>
+            Need help picking the right laptop, comparing headphones, or checking
+            demo order details? Send us a message using the form.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <strong>Email Support</strong>
+                <span>support@techcart-demo.com</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <strong>Customer Care</strong>
+                <span>Mon–Sat, 9:00 AM – 7:00 PM IST</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <strong>Location</strong>
+                <span>Online Electronics Store (India)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Your Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+          >
+
+          <label for="email">Email Address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          >
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="How can we help you today?"
+            required
+          ></textarea>
+
+          <button class="btn btn-primary" type="submit">
+            Send Message <span aria-hidden="true">→</span>
+          </button>
+
+          <p
+            id="formMessage"
+            class="form-message"
+            role="status"
+            aria-live="polite">
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="TechCart home">
+            <span class="brand-mark" aria-hidden="true">T</span>Tech<span>Cart</span>
+          </a>
+          <p>
+            Technology Made Easy. Shopping Made Smarter. Explore everyday
+            electronics built for students, professionals, and tech enthusiasts.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#products" data-footer-category="smartphones">Smartphones</a></li>
+            <li><a href="#products" data-footer-category="laptops">Laptops</a></li>
+            <li><a href="#products" data-footer-category="audio">Headphones &amp; Audio</a></li>
+            <li><a href="#products" data-footer-category="watches">Smart Watches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Account</h3>
+          <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> TechCart. All rights reserved. Academic demonstration project.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+</body>
+</html>

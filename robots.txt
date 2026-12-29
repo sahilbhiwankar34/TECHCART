@@ -1,0 +1,10 @@
+# TechCart robots.txt
+# Replace https://example.com with your final deployed domain before submitting to Google Search Console.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /BACKEND/
+Disallow: /profile.html
+
+Sitemap: https://example.com/sitemap.xml
