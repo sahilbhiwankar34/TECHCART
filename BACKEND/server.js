@@ -344,6 +344,7 @@ const PUBLIC_FILES = new Set([
   "profile.js",
   "robots.txt",
   "sitemap.xml",
+  "google8f10190472d8460b.html",
 ]);
 
 app.get("/", (req, res) => {
